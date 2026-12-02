@@ -1,0 +1,9 @@
+.venv/
+.venv311/
+venv311/
+.pip-cache/
+__pycache__/
+*.py[cod]
+python-*.exe
+python-install*.log
+image/
